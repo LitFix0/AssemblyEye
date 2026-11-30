@@ -8,7 +8,7 @@ const PRODUCTS: ProductInfo[] = [
 
 const row = (n: number, over: Partial<InspectionSummary> = {}): InspectionSummary => ({
   inspection_id: n.toString(16).padStart(32, "0"), created_at: "2026-01-10T12:00:00Z", product: "screw_bag",
-  spec_version: "0.2", status: "PASS", image_name: `img${n}.png`, detector: "fake", finding_codes: [], total_ms: 120.4, ...over,
+  spec_version: "0.2", status: "PASS", image_name: `img${n}.png`, detector: "fake", finding_codes: [], total_ms: 120.4, latest_review: null, ...over,
 });
 
 const detail = (r: InspectionSummary): InspectionResponse => ({

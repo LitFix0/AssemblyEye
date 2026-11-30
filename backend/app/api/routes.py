@@ -1,5 +1,6 @@
 import logging
 import shutil
+import sqlite3
 from datetime import datetime
 
 from fastapi import APIRouter, File, Form, Query, Request, Response, UploadFile
@@ -7,14 +8,15 @@ from fastapi.responses import FileResponse
 
 from app.api.errors import ApiError
 from app.core.image_io import MAX_BYTES, ImageValidationError
-from app.schemas.api import (ErrorResponse, HealthResponse, InspectionList, InspectionResponse, ProductInfo)
+from app.schemas.api import (ErrorResponse, HealthResponse, InspectionList, InspectionResponse, ProductInfo,
+                             ReviewIn, ReviewOut)
 from app.schemas.inspection import Status
 from app.services.inspection_service import ID_RE, inspect_bytes
 
 log = logging.getLogger("vav.api")
 router = APIRouter()
-ERRORS = {404: {"model": ErrorResponse}, 413: {"model": ErrorResponse}, 422: {"model": ErrorResponse},
-          503: {"model": ErrorResponse}}
+ERRORS = {404: {"model": ErrorResponse}, 409: {"model": ErrorResponse}, 413: {"model": ErrorResponse},
+          422: {"model": ErrorResponse}, 503: {"model": ErrorResponse}}
 
 
 def _products(request: Request) -> list[ProductInfo]:
@@ -50,10 +52,11 @@ def inspect(request: Request, product: str = Form(...), file: UploadFile = File(
 @router.get("/inspections", response_model=InspectionList, responses=ERRORS)
 def list_inspections(request: Request, product: str | None = None, status: Status | None = None,
                      code: str | None = None, since: datetime | None = None, until: datetime | None = None,
-                     limit: int = Query(50, ge=1, le=200), offset: int = Query(0, ge=0)):
+                     reviewed: bool | None = None, limit: int = Query(50, ge=1, le=200),
+                     offset: int = Query(0, ge=0)):
     """Newest first. `since` is inclusive, `until` exclusive; naive datetimes are read as UTC."""
     return request.app.state.store.search(product=product, status=status.value if status else None, code=code,
-                                          since=since, until=until, limit=limit, offset=offset)
+                                          since=since, until=until, reviewed=reviewed, limit=limit, offset=offset)
 
 
 def _valid_id(iid: str) -> str:
@@ -84,6 +87,30 @@ def delete_inspection(request: Request, iid: str):
     if not (had_row or had_folder):
         raise ApiError(404, "not_found", "no such inspection")
     return Response(status_code=204)
+
+
+@router.post("/inspections/{iid}/review", response_model=ReviewOut, status_code=201, responses=ERRORS)
+def add_review(request: Request, iid: str, body: ReviewIn):
+    """Record a human opinion on a REVIEW inspection. Only REVIEW results can be reviewed; the
+    inspection's own status is never changed, and several reviews can be added (the newest counts)."""
+    store = request.app.state.store
+    status = store.status_of(_valid_id(iid))
+    if status is None:
+        raise ApiError(404, "not_found", "no such inspection")
+    if status != "REVIEW":
+        raise ApiError(409, "not_reviewable", f"only REVIEW inspections can be reviewed (this one is {status})")
+    try:
+        return store.add_review(iid, body.decision, body.reviewer, body.note)
+    except sqlite3.IntegrityError:  # deleted between the check and the insert
+        raise ApiError(404, "not_found", "no such inspection")
+
+
+@router.get("/inspections/{iid}/reviews", response_model=list[ReviewOut], responses=ERRORS)
+def list_reviews(request: Request, iid: str):
+    store = request.app.state.store
+    if not store.exists(_valid_id(iid)):
+        raise ApiError(404, "not_found", "no such inspection")
+    return store.reviews_for(iid)
 
 
 @router.get("/inspections/{iid}/{kind}", responses=ERRORS)

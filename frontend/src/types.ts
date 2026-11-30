@@ -1,5 +1,6 @@
 // Mirrors backend/app/schemas (inspection.py, api.py). If the API changes, change this file and the tests.
 export type Status = "PASS" | "FAIL" | "REVIEW";
+export type Decision = "confirm_pass" | "confirm_fail" | "unsure";
 
 export interface Finding {
   code: string;
@@ -56,6 +57,7 @@ export interface InspectionSummary {
   detector: string;
   finding_codes: string[];
   total_ms: number;
+  latest_review: Decision | null;
 }
 
 export interface InspectionList {
@@ -63,4 +65,14 @@ export interface InspectionList {
   total: number;
   limit: number;
   offset: number;
+}
+
+/** A reviewer's opinion. Not ground truth, and it never changes the inspection's own status. */
+export interface Review {
+  review_id: string;
+  inspection_id: string;
+  created_at: string;
+  decision: Decision;
+  reviewer: string;
+  note: string;
 }

@@ -1,0 +1,18 @@
+product: screw_bag
+version: "0.2-st08-nutwasher-experiment"
+description: >
+  EXPERIMENT (ST-08c): same as screw_bag v0.2-st04 plus nut and washer declared confusable, so a washer read
+  as a nut (right total, wrong split) gives REVIEW instead of FAIL. Not the production spec.
+thresholds:
+  accept_conf: 0.60
+  review_conf: 0.30
+required_counts:
+  screw_long: 1
+  screw_short: 1
+  nut: 2
+  washer: 2
+competing_classes:
+  - [screw_long, screw_short]
+  - [nut, washer]
+competing_iou: 0.7
+duplicate_iou: 0.7

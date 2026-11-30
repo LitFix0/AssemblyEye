@@ -65,3 +65,4 @@ table.history .actions { white-space: nowrap; display: flex; gap: 6px; }
 .pager { display: flex; gap: 8px; align-items: center; margin: 12px 0; }
 .detail { margin-top: 24px; border-top: 2px solid var(--line); padding-top: 8px; }
 .detail-head { display: flex; justify-content: space-between; align-items: center; }
+textarea { font: inherit; padding: 6px; width: 100%; box-sizing: border-box; }

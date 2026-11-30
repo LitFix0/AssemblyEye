@@ -3,7 +3,7 @@
  "detector": "yolo:screw_bag_A_s42_best.pt@5ac8ab93847f imgsz=640 min_conf=0.1",
  "split": "dev",
  "suppress": true,
- "spec_version": "0.2-st04",
+ "spec_version": "0.2-st08-nutwasher-experiment",
  "accept": 0.6,
  "review": 0.3,
  "groups": {
@@ -15,14 +15,14 @@
   },
   "logical": {
    "PASS": 1,
-   "REVIEW": 17,
-   "FAIL": 25,
+   "REVIEW": 25,
+   "FAIL": 17,
    "n": 43
   },
   "structural": {
    "PASS": 16,
-   "REVIEW": 6,
-   "FAIL": 4,
+   "REVIEW": 7,
+   "FAIL": 3,
    "n": 26
   }
  },
@@ -120,29 +120,29 @@
   },
   "1_additional_washer+1_missing_nut": {
    "PASS": 0,
-   "REVIEW": 0,
-   "FAIL": 2,
+   "REVIEW": 2,
+   "FAIL": 0,
    "n": 2,
    "group": "logical"
   },
   "1_additional_nut+1_missing_washer": {
    "PASS": 0,
-   "REVIEW": 0,
-   "FAIL": 2,
+   "REVIEW": 2,
+   "FAIL": 0,
    "n": 2,
    "group": "logical"
   },
   "2_additional_nuts+2_missing_washers": {
    "PASS": 0,
-   "REVIEW": 0,
-   "FAIL": 2,
+   "REVIEW": 2,
+   "FAIL": 0,
    "n": 2,
    "group": "logical"
   },
   "2_additional_washers+2_missing_nuts": {
    "PASS": 0,
-   "REVIEW": 0,
-   "FAIL": 2,
+   "REVIEW": 2,
+   "FAIL": 0,
    "n": 2,
    "group": "logical"
   },
@@ -162,8 +162,8 @@
   },
   "color": {
    "PASS": 4,
-   "REVIEW": 0,
-   "FAIL": 1,
+   "REVIEW": 1,
+   "FAIL": 0,
    "n": 5,
    "group": "structural"
   },
@@ -912,114 +912,98 @@
    "image": "test/logical_anomalies/117.png",
    "group": "logical",
    "stratum": "1_additional_washer+1_missing_nut",
-   "verdict": "FAIL",
+   "verdict": "REVIEW",
    "findings": [
-    "MISSING:nut",
-    "EXTRA:washer"
+    "CLASS_SPLIT:nut/washer"
    ],
    "messages": [
-    "nut: expected 2, found 1 confident + 0 uncertain",
-    "washer: expected 2, found 3 confident (extra part?)"
+    "nut/washer: right total (4) but wrong split: nut 1 (expected 2); washer 3 (expected 2). A part may be the wrong length or mis-classified. Check it by eye."
    ]
   },
   {
    "image": "test/logical_anomalies/119.png",
    "group": "logical",
    "stratum": "1_additional_nut+1_missing_washer",
-   "verdict": "FAIL",
+   "verdict": "REVIEW",
    "findings": [
-    "EXTRA:nut",
-    "MISSING:washer"
+    "CLASS_SPLIT:nut/washer"
    ],
    "messages": [
-    "nut: expected 2, found 3 confident (extra part?)",
-    "washer: expected 2, found 1 confident + 0 uncertain"
+    "nut/washer: right total (4) but wrong split: nut 3 (expected 2); washer 1 (expected 2). A part may be the wrong length or mis-classified. Check it by eye."
    ]
   },
   {
    "image": "test/logical_anomalies/121.png",
    "group": "logical",
    "stratum": "2_additional_nuts+2_missing_washers",
-   "verdict": "FAIL",
+   "verdict": "REVIEW",
    "findings": [
-    "EXTRA:nut",
-    "MISSING:washer"
+    "CLASS_SPLIT:nut/washer"
    ],
    "messages": [
-    "nut: expected 2, found 4 confident (extra part?)",
-    "washer: expected 2, found 0 confident + 0 uncertain"
+    "nut/washer: right total (4) but wrong split: nut 4 (expected 2); washer 0 (expected 2). A part may be the wrong length or mis-classified. Check it by eye."
    ]
   },
   {
    "image": "test/logical_anomalies/126.png",
    "group": "logical",
    "stratum": "2_additional_washers+2_missing_nuts",
-   "verdict": "FAIL",
+   "verdict": "REVIEW",
    "findings": [
-    "MISSING:nut",
-    "EXTRA:washer"
+    "CLASS_SPLIT:nut/washer"
    ],
    "messages": [
-    "nut: expected 2, found 0 confident + 0 uncertain",
-    "washer: expected 2, found 4 confident (extra part?)"
+    "nut/washer: right total (4) but wrong split: nut 0 (expected 2); washer 4 (expected 2). A part may be the wrong length or mis-classified. Check it by eye."
    ]
   },
   {
    "image": "test/logical_anomalies/127.png",
    "group": "logical",
    "stratum": "2_additional_nuts+2_missing_washers",
-   "verdict": "FAIL",
+   "verdict": "REVIEW",
    "findings": [
-    "EXTRA:nut",
-    "MISSING:washer"
+    "CLASS_SPLIT:nut/washer"
    ],
    "messages": [
-    "nut: expected 2, found 4 confident (extra part?)",
-    "washer: expected 2, found 0 confident + 0 uncertain"
+    "nut/washer: right total (4) but wrong split: nut 4 (expected 2); washer 0 (expected 2). A part may be the wrong length or mis-classified. Check it by eye."
    ]
   },
   {
    "image": "test/logical_anomalies/128.png",
    "group": "logical",
    "stratum": "2_additional_washers+2_missing_nuts",
-   "verdict": "FAIL",
+   "verdict": "REVIEW",
    "findings": [
     "UNCERTAIN_PART:screw_long",
-    "MISSING:nut",
-    "EXTRA:washer"
+    "CLASS_SPLIT:nut/washer"
    ],
    "messages": [
     "screw_long: expected 1; only 0 confident, 1 low-confidence - needs human check",
-    "nut: expected 2, found 0 confident + 0 uncertain",
-    "washer: expected 2, found 4 confident (extra part?)"
+    "nut/washer: right total (4) but wrong split: nut 0 (expected 2); washer 4 (expected 2). A part may be the wrong length or mis-classified. Check it by eye."
    ]
   },
   {
    "image": "test/logical_anomalies/135.png",
    "group": "logical",
    "stratum": "1_additional_washer+1_missing_nut",
-   "verdict": "FAIL",
+   "verdict": "REVIEW",
    "findings": [
-    "MISSING:nut",
-    "EXTRA:washer"
+    "CLASS_SPLIT:nut/washer"
    ],
    "messages": [
-    "nut: expected 2, found 1 confident + 0 uncertain",
-    "washer: expected 2, found 3 confident (extra part?)"
+    "nut/washer: right total (4) but wrong split: nut 1 (expected 2); washer 3 (expected 2). A part may be the wrong length or mis-classified. Check it by eye."
    ]
   },
   {
    "image": "test/logical_anomalies/136.png",
    "group": "logical",
    "stratum": "1_additional_nut+1_missing_washer",
-   "verdict": "FAIL",
+   "verdict": "REVIEW",
    "findings": [
-    "EXTRA:nut",
-    "MISSING:washer"
+    "CLASS_SPLIT:nut/washer"
    ],
    "messages": [
-    "nut: expected 2, found 3 confident (extra part?)",
-    "washer: expected 2, found 1 confident + 0 uncertain"
+    "nut/washer: right total (4) but wrong split: nut 3 (expected 2); washer 1 (expected 2). A part may be the wrong length or mis-classified. Check it by eye."
    ]
   },
   {
@@ -1182,14 +1166,12 @@
    "image": "test/structural_anomalies/055.png",
    "group": "structural",
    "stratum": "color",
-   "verdict": "FAIL",
+   "verdict": "REVIEW",
    "findings": [
-    "EXTRA:nut",
-    "MISSING:washer"
+    "CLASS_SPLIT:nut/washer"
    ],
    "messages": [
-    "nut: expected 2, found 3 confident (extra part?)",
-    "washer: expected 2, found 1 confident + 0 uncertain"
+    "nut/washer: right total (4) but wrong split: nut 3 (expected 2); washer 1 (expected 2). A part may be the wrong length or mis-classified. Check it by eye."
    ]
   },
   {

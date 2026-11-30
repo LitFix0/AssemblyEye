@@ -1,8 +1,9 @@
 import { useCallback, useEffect, useState } from "react";
 import { ApiRequestError, deleteInspection, getInspection, listInspections } from "../api";
-import { dayStartIso, nextDayStartIso } from "../format";
+import { DECISION_TEXT, dayStartIso, nextDayStartIso } from "../format";
 import type { InspectionList, InspectionResponse, ProductInfo, Status } from "../types";
 import ResultView from "./ResultView";
+import ReviewPanel from "./ReviewPanel";
 
 const PAGE = 20;
 
@@ -12,8 +13,9 @@ interface Draft {
   code: string;
   from: string; // "YYYY-MM-DD" or ""
   to: string;
+  reviewed: "" | "true" | "false";
 }
-const EMPTY: Draft = { product: "", status: "", code: "", from: "", to: "" };
+const EMPTY: Draft = { product: "", status: "", code: "", from: "", to: "", reviewed: "" };
 
 const msg = (e: unknown) => (e instanceof ApiRequestError ? `${e.message} (${e.code})` : "Unexpected error.");
 
@@ -37,6 +39,7 @@ export default function History({ products }: { products: ProductInfo[] }) {
       code: applied.code.trim(),
       since: applied.from ? dayStartIso(applied.from) : "",
       until: applied.to ? nextDayStartIso(applied.to) : "",
+      reviewed: applied.reviewed,
       limit: PAGE,
       offset,
     })
@@ -106,6 +109,14 @@ export default function History({ products }: { products: ProductInfo[] }) {
           </select>
         </label>
         <label>
+          Reviewed
+          <select value={draft.reviewed} onChange={(e) => setDraft({ ...draft, reviewed: e.target.value as Draft["reviewed"] })}>
+            <option value="">Either</option>
+            <option value="false">Not reviewed</option>
+            <option value="true">Reviewed</option>
+          </select>
+        </label>
+        <label>
           Finding code
           <input type="text" placeholder="e.g. MISSING" value={draft.code} onChange={(e) => setDraft({ ...draft, code: e.target.value })} />
         </label>
@@ -132,7 +143,7 @@ export default function History({ products }: { products: ProductInfo[] }) {
             <table className="history">
               <thead>
                 <tr>
-                  <th>Time</th><th>Product</th><th>Status</th><th>Image</th><th>Findings</th><th>ms</th><th></th>
+                  <th>Time</th><th>Product</th><th>Status</th><th>Image</th><th>Findings</th><th>Review</th><th>ms</th><th></th>
                 </tr>
               </thead>
               <tbody>
@@ -143,6 +154,7 @@ export default function History({ products }: { products: ProductInfo[] }) {
                     <td><span className={`chip chip-${r.status.toLowerCase()}`}>{r.status}</span></td>
                     <td>{r.image_name}</td>
                     <td>{r.finding_codes.length ? r.finding_codes.join(", ") : "—"}</td>
+                    <td>{r.latest_review ? DECISION_TEXT[r.latest_review] : r.status === "REVIEW" ? "awaiting review" : "—"}</td>
                     <td>{Math.round(r.total_ms)}</td>
                     <td className="actions">
                       <button type="button" onClick={() => open(r.inspection_id)} aria-label={`View ${r.image_name}`}>View</button>
@@ -168,6 +180,9 @@ export default function History({ products }: { products: ProductInfo[] }) {
             <button type="button" className="secondary" onClick={() => setDetail(null)}>Close</button>
           </div>
           <ResultView response={detail} />
+          {detail.result.status === "REVIEW" && (
+            <ReviewPanel inspectionId={detail.inspection_id} onSaved={() => setReload((n) => n + 1)} />
+          )}
         </div>
       )}
     </section>

@@ -1,0 +1,321 @@
+image,group,stratum,perturbation,baseline,verdict,move
+test/good/003.png,normal,good,brightness-30%,PASS,PASS,same
+test/good/003.png,normal,good,brightness-15%,PASS,PASS,same
+test/good/003.png,normal,good,brightness+15%,PASS,PASS,same
+test/good/003.png,normal,good,brightness+30%,PASS,PASS,same
+test/good/003.png,normal,good,contrast x0.7,PASS,PASS,same
+test/good/003.png,normal,good,contrast x1.3,PASS,PASS,same
+test/good/003.png,normal,good,blur k=5,PASS,PASS,same
+test/good/003.png,normal,good,blur k=9,PASS,PASS,same
+test/good/003.png,normal,good,noise sigma=5,PASS,PASS,same
+test/good/003.png,normal,good,noise sigma=15,PASS,FAIL,to_flag
+test/good/003.png,normal,good,rotate -5 deg,PASS,PASS,same
+test/good/003.png,normal,good,rotate -2 deg,PASS,PASS,same
+test/good/003.png,normal,good,rotate +2 deg,PASS,PASS,same
+test/good/003.png,normal,good,rotate +5 deg,PASS,PASS,same
+test/good/003.png,normal,good,occlude 5%,PASS,PASS,same
+test/good/003.png,normal,good,occlude 10%,PASS,FAIL,to_flag
+test/good/030.png,normal,good,brightness-30%,PASS,PASS,same
+test/good/030.png,normal,good,brightness-15%,PASS,PASS,same
+test/good/030.png,normal,good,brightness+15%,PASS,PASS,same
+test/good/030.png,normal,good,brightness+30%,PASS,PASS,same
+test/good/030.png,normal,good,contrast x0.7,PASS,PASS,same
+test/good/030.png,normal,good,contrast x1.3,PASS,PASS,same
+test/good/030.png,normal,good,blur k=5,PASS,PASS,same
+test/good/030.png,normal,good,blur k=9,PASS,PASS,same
+test/good/030.png,normal,good,noise sigma=5,PASS,PASS,same
+test/good/030.png,normal,good,noise sigma=15,PASS,REVIEW,to_flag
+test/good/030.png,normal,good,rotate -5 deg,PASS,PASS,same
+test/good/030.png,normal,good,rotate -2 deg,PASS,PASS,same
+test/good/030.png,normal,good,rotate +2 deg,PASS,PASS,same
+test/good/030.png,normal,good,rotate +5 deg,PASS,PASS,same
+test/good/030.png,normal,good,occlude 5%,PASS,FAIL,to_flag
+test/good/030.png,normal,good,occlude 10%,PASS,FAIL,to_flag
+test/good/040.png,normal,good,brightness-30%,PASS,PASS,same
+test/good/040.png,normal,good,brightness-15%,PASS,PASS,same
+test/good/040.png,normal,good,brightness+15%,PASS,PASS,same
+test/good/040.png,normal,good,brightness+30%,PASS,PASS,same
+test/good/040.png,normal,good,contrast x0.7,PASS,PASS,same
+test/good/040.png,normal,good,contrast x1.3,PASS,PASS,same
+test/good/040.png,normal,good,blur k=5,PASS,PASS,same
+test/good/040.png,normal,good,blur k=9,PASS,PASS,same
+test/good/040.png,normal,good,noise sigma=5,PASS,PASS,same
+test/good/040.png,normal,good,noise sigma=15,PASS,FAIL,to_flag
+test/good/040.png,normal,good,rotate -5 deg,PASS,PASS,same
+test/good/040.png,normal,good,rotate -2 deg,PASS,PASS,same
+test/good/040.png,normal,good,rotate +2 deg,PASS,PASS,same
+test/good/040.png,normal,good,rotate +5 deg,PASS,PASS,same
+test/good/040.png,normal,good,occlude 5%,PASS,PASS,same
+test/good/040.png,normal,good,occlude 10%,PASS,PASS,same
+test/good/064.png,normal,good,brightness-30%,PASS,PASS,same
+test/good/064.png,normal,good,brightness-15%,PASS,PASS,same
+test/good/064.png,normal,good,brightness+15%,PASS,PASS,same
+test/good/064.png,normal,good,brightness+30%,PASS,PASS,same
+test/good/064.png,normal,good,contrast x0.7,PASS,PASS,same
+test/good/064.png,normal,good,contrast x1.3,PASS,PASS,same
+test/good/064.png,normal,good,blur k=5,PASS,PASS,same
+test/good/064.png,normal,good,blur k=9,PASS,PASS,same
+test/good/064.png,normal,good,noise sigma=5,PASS,PASS,same
+test/good/064.png,normal,good,noise sigma=15,PASS,FAIL,to_flag
+test/good/064.png,normal,good,rotate -5 deg,PASS,PASS,same
+test/good/064.png,normal,good,rotate -2 deg,PASS,PASS,same
+test/good/064.png,normal,good,rotate +2 deg,PASS,PASS,same
+test/good/064.png,normal,good,rotate +5 deg,PASS,PASS,same
+test/good/064.png,normal,good,occlude 5%,PASS,PASS,same
+test/good/064.png,normal,good,occlude 10%,PASS,FAIL,to_flag
+test/good/082.png,normal,good,brightness-30%,PASS,PASS,same
+test/good/082.png,normal,good,brightness-15%,PASS,PASS,same
+test/good/082.png,normal,good,brightness+15%,PASS,PASS,same
+test/good/082.png,normal,good,brightness+30%,PASS,PASS,same
+test/good/082.png,normal,good,contrast x0.7,PASS,PASS,same
+test/good/082.png,normal,good,contrast x1.3,PASS,PASS,same
+test/good/082.png,normal,good,blur k=5,PASS,PASS,same
+test/good/082.png,normal,good,blur k=9,PASS,PASS,same
+test/good/082.png,normal,good,noise sigma=5,PASS,PASS,same
+test/good/082.png,normal,good,noise sigma=15,PASS,FAIL,to_flag
+test/good/082.png,normal,good,rotate -5 deg,PASS,PASS,same
+test/good/082.png,normal,good,rotate -2 deg,PASS,PASS,same
+test/good/082.png,normal,good,rotate +2 deg,PASS,PASS,same
+test/good/082.png,normal,good,rotate +5 deg,PASS,PASS,same
+test/good/082.png,normal,good,occlude 5%,PASS,PASS,same
+test/good/082.png,normal,good,occlude 10%,PASS,PASS,same
+test/good/095.png,normal,good,brightness-30%,PASS,PASS,same
+test/good/095.png,normal,good,brightness-15%,PASS,PASS,same
+test/good/095.png,normal,good,brightness+15%,PASS,PASS,same
+test/good/095.png,normal,good,brightness+30%,PASS,PASS,same
+test/good/095.png,normal,good,contrast x0.7,PASS,PASS,same
+test/good/095.png,normal,good,contrast x1.3,PASS,PASS,same
+test/good/095.png,normal,good,blur k=5,PASS,PASS,same
+test/good/095.png,normal,good,blur k=9,PASS,REVIEW,to_flag
+test/good/095.png,normal,good,noise sigma=5,PASS,PASS,same
+test/good/095.png,normal,good,noise sigma=15,PASS,FAIL,to_flag
+test/good/095.png,normal,good,rotate -5 deg,PASS,PASS,same
+test/good/095.png,normal,good,rotate -2 deg,PASS,PASS,same
+test/good/095.png,normal,good,rotate +2 deg,PASS,PASS,same
+test/good/095.png,normal,good,rotate +5 deg,PASS,FAIL,to_flag
+test/good/095.png,normal,good,occlude 5%,PASS,PASS,same
+test/good/095.png,normal,good,occlude 10%,PASS,PASS,same
+test/good/106.png,normal,good,brightness-30%,PASS,PASS,same
+test/good/106.png,normal,good,brightness-15%,PASS,PASS,same
+test/good/106.png,normal,good,brightness+15%,PASS,PASS,same
+test/good/106.png,normal,good,brightness+30%,PASS,PASS,same
+test/good/106.png,normal,good,contrast x0.7,PASS,PASS,same
+test/good/106.png,normal,good,contrast x1.3,PASS,PASS,same
+test/good/106.png,normal,good,blur k=5,PASS,PASS,same
+test/good/106.png,normal,good,blur k=9,PASS,PASS,same
+test/good/106.png,normal,good,noise sigma=5,PASS,PASS,same
+test/good/106.png,normal,good,noise sigma=15,PASS,FAIL,to_flag
+test/good/106.png,normal,good,rotate -5 deg,PASS,PASS,same
+test/good/106.png,normal,good,rotate -2 deg,PASS,PASS,same
+test/good/106.png,normal,good,rotate +2 deg,PASS,PASS,same
+test/good/106.png,normal,good,rotate +5 deg,PASS,PASS,same
+test/good/106.png,normal,good,occlude 5%,PASS,FAIL,to_flag
+test/good/106.png,normal,good,occlude 10%,PASS,FAIL,to_flag
+test/logical_anomalies/000.png,logical,screw_too_long,brightness-30%,FAIL,REVIEW,relaxed
+test/logical_anomalies/000.png,logical,screw_too_long,brightness-15%,FAIL,FAIL,same
+test/logical_anomalies/000.png,logical,screw_too_long,brightness+15%,FAIL,FAIL,same
+test/logical_anomalies/000.png,logical,screw_too_long,brightness+30%,FAIL,REVIEW,relaxed
+test/logical_anomalies/000.png,logical,screw_too_long,contrast x0.7,FAIL,FAIL,same
+test/logical_anomalies/000.png,logical,screw_too_long,contrast x1.3,FAIL,FAIL,same
+test/logical_anomalies/000.png,logical,screw_too_long,blur k=5,FAIL,REVIEW,relaxed
+test/logical_anomalies/000.png,logical,screw_too_long,blur k=9,FAIL,REVIEW,relaxed
+test/logical_anomalies/000.png,logical,screw_too_long,noise sigma=5,FAIL,FAIL,same
+test/logical_anomalies/000.png,logical,screw_too_long,noise sigma=15,FAIL,FAIL,same
+test/logical_anomalies/000.png,logical,screw_too_long,rotate -5 deg,FAIL,REVIEW,relaxed
+test/logical_anomalies/000.png,logical,screw_too_long,rotate -2 deg,FAIL,REVIEW,relaxed
+test/logical_anomalies/000.png,logical,screw_too_long,rotate +2 deg,FAIL,REVIEW,relaxed
+test/logical_anomalies/000.png,logical,screw_too_long,rotate +5 deg,FAIL,REVIEW,relaxed
+test/logical_anomalies/000.png,logical,screw_too_long,occlude 5%,FAIL,FAIL,same
+test/logical_anomalies/000.png,logical,screw_too_long,occlude 10%,FAIL,FAIL,same
+test/logical_anomalies/020.png,logical,screw_too_long,brightness-30%,REVIEW,REVIEW,same
+test/logical_anomalies/020.png,logical,screw_too_long,brightness-15%,REVIEW,REVIEW,same
+test/logical_anomalies/020.png,logical,screw_too_long,brightness+15%,REVIEW,REVIEW,same
+test/logical_anomalies/020.png,logical,screw_too_long,brightness+30%,REVIEW,REVIEW,same
+test/logical_anomalies/020.png,logical,screw_too_long,contrast x0.7,REVIEW,REVIEW,same
+test/logical_anomalies/020.png,logical,screw_too_long,contrast x1.3,REVIEW,REVIEW,same
+test/logical_anomalies/020.png,logical,screw_too_long,blur k=5,REVIEW,FAIL,escalated
+test/logical_anomalies/020.png,logical,screw_too_long,blur k=9,REVIEW,FAIL,escalated
+test/logical_anomalies/020.png,logical,screw_too_long,noise sigma=5,REVIEW,REVIEW,same
+test/logical_anomalies/020.png,logical,screw_too_long,noise sigma=15,REVIEW,FAIL,escalated
+test/logical_anomalies/020.png,logical,screw_too_long,rotate -5 deg,REVIEW,REVIEW,same
+test/logical_anomalies/020.png,logical,screw_too_long,rotate -2 deg,REVIEW,REVIEW,same
+test/logical_anomalies/020.png,logical,screw_too_long,rotate +2 deg,REVIEW,REVIEW,same
+test/logical_anomalies/020.png,logical,screw_too_long,rotate +5 deg,REVIEW,REVIEW,same
+test/logical_anomalies/020.png,logical,screw_too_long,occlude 5%,REVIEW,FAIL,escalated
+test/logical_anomalies/020.png,logical,screw_too_long,occlude 10%,REVIEW,FAIL,escalated
+test/logical_anomalies/034.png,logical,screw_too_short,brightness-30%,REVIEW,REVIEW,same
+test/logical_anomalies/034.png,logical,screw_too_short,brightness-15%,REVIEW,REVIEW,same
+test/logical_anomalies/034.png,logical,screw_too_short,brightness+15%,REVIEW,REVIEW,same
+test/logical_anomalies/034.png,logical,screw_too_short,brightness+30%,REVIEW,REVIEW,same
+test/logical_anomalies/034.png,logical,screw_too_short,contrast x0.7,REVIEW,REVIEW,same
+test/logical_anomalies/034.png,logical,screw_too_short,contrast x1.3,REVIEW,REVIEW,same
+test/logical_anomalies/034.png,logical,screw_too_short,blur k=5,REVIEW,REVIEW,same
+test/logical_anomalies/034.png,logical,screw_too_short,blur k=9,REVIEW,REVIEW,same
+test/logical_anomalies/034.png,logical,screw_too_short,noise sigma=5,REVIEW,REVIEW,same
+test/logical_anomalies/034.png,logical,screw_too_short,noise sigma=15,REVIEW,FAIL,escalated
+test/logical_anomalies/034.png,logical,screw_too_short,rotate -5 deg,REVIEW,REVIEW,same
+test/logical_anomalies/034.png,logical,screw_too_short,rotate -2 deg,REVIEW,REVIEW,same
+test/logical_anomalies/034.png,logical,screw_too_short,rotate +2 deg,REVIEW,REVIEW,same
+test/logical_anomalies/034.png,logical,screw_too_short,rotate +5 deg,REVIEW,REVIEW,same
+test/logical_anomalies/034.png,logical,screw_too_short,occlude 5%,REVIEW,REVIEW,same
+test/logical_anomalies/034.png,logical,screw_too_short,occlude 10%,REVIEW,FAIL,escalated
+test/logical_anomalies/048.png,logical,1_additional_washer,brightness-30%,FAIL,FAIL,same
+test/logical_anomalies/048.png,logical,1_additional_washer,brightness-15%,FAIL,FAIL,same
+test/logical_anomalies/048.png,logical,1_additional_washer,brightness+15%,FAIL,FAIL,same
+test/logical_anomalies/048.png,logical,1_additional_washer,brightness+30%,FAIL,FAIL,same
+test/logical_anomalies/048.png,logical,1_additional_washer,contrast x0.7,FAIL,FAIL,same
+test/logical_anomalies/048.png,logical,1_additional_washer,contrast x1.3,FAIL,FAIL,same
+test/logical_anomalies/048.png,logical,1_additional_washer,blur k=5,FAIL,FAIL,same
+test/logical_anomalies/048.png,logical,1_additional_washer,blur k=9,FAIL,FAIL,same
+test/logical_anomalies/048.png,logical,1_additional_washer,noise sigma=5,FAIL,FAIL,same
+test/logical_anomalies/048.png,logical,1_additional_washer,noise sigma=15,FAIL,FAIL,same
+test/logical_anomalies/048.png,logical,1_additional_washer,rotate -5 deg,FAIL,FAIL,same
+test/logical_anomalies/048.png,logical,1_additional_washer,rotate -2 deg,FAIL,FAIL,same
+test/logical_anomalies/048.png,logical,1_additional_washer,rotate +2 deg,FAIL,FAIL,same
+test/logical_anomalies/048.png,logical,1_additional_washer,rotate +5 deg,FAIL,FAIL,same
+test/logical_anomalies/048.png,logical,1_additional_washer,occlude 5%,FAIL,FAIL,same
+test/logical_anomalies/048.png,logical,1_additional_washer,occlude 10%,FAIL,FAIL,same
+test/logical_anomalies/069.png,logical,1_missing_nut,brightness-30%,FAIL,FAIL,same
+test/logical_anomalies/069.png,logical,1_missing_nut,brightness-15%,FAIL,FAIL,same
+test/logical_anomalies/069.png,logical,1_missing_nut,brightness+15%,FAIL,FAIL,same
+test/logical_anomalies/069.png,logical,1_missing_nut,brightness+30%,FAIL,FAIL,same
+test/logical_anomalies/069.png,logical,1_missing_nut,contrast x0.7,FAIL,FAIL,same
+test/logical_anomalies/069.png,logical,1_missing_nut,contrast x1.3,FAIL,FAIL,same
+test/logical_anomalies/069.png,logical,1_missing_nut,blur k=5,FAIL,FAIL,same
+test/logical_anomalies/069.png,logical,1_missing_nut,blur k=9,FAIL,FAIL,same
+test/logical_anomalies/069.png,logical,1_missing_nut,noise sigma=5,FAIL,FAIL,same
+test/logical_anomalies/069.png,logical,1_missing_nut,noise sigma=15,FAIL,FAIL,same
+test/logical_anomalies/069.png,logical,1_missing_nut,rotate -5 deg,FAIL,FAIL,same
+test/logical_anomalies/069.png,logical,1_missing_nut,rotate -2 deg,FAIL,FAIL,same
+test/logical_anomalies/069.png,logical,1_missing_nut,rotate +2 deg,FAIL,FAIL,same
+test/logical_anomalies/069.png,logical,1_missing_nut,rotate +5 deg,FAIL,FAIL,same
+test/logical_anomalies/069.png,logical,1_missing_nut,occlude 5%,FAIL,FAIL,same
+test/logical_anomalies/069.png,logical,1_missing_nut,occlude 10%,FAIL,FAIL,same
+test/logical_anomalies/081.png,logical,1_missing_long_screw,brightness-30%,FAIL,FAIL,same
+test/logical_anomalies/081.png,logical,1_missing_long_screw,brightness-15%,FAIL,FAIL,same
+test/logical_anomalies/081.png,logical,1_missing_long_screw,brightness+15%,FAIL,FAIL,same
+test/logical_anomalies/081.png,logical,1_missing_long_screw,brightness+30%,FAIL,FAIL,same
+test/logical_anomalies/081.png,logical,1_missing_long_screw,contrast x0.7,FAIL,FAIL,same
+test/logical_anomalies/081.png,logical,1_missing_long_screw,contrast x1.3,FAIL,FAIL,same
+test/logical_anomalies/081.png,logical,1_missing_long_screw,blur k=5,FAIL,FAIL,same
+test/logical_anomalies/081.png,logical,1_missing_long_screw,blur k=9,FAIL,FAIL,same
+test/logical_anomalies/081.png,logical,1_missing_long_screw,noise sigma=5,FAIL,FAIL,same
+test/logical_anomalies/081.png,logical,1_missing_long_screw,noise sigma=15,FAIL,FAIL,same
+test/logical_anomalies/081.png,logical,1_missing_long_screw,rotate -5 deg,FAIL,FAIL,same
+test/logical_anomalies/081.png,logical,1_missing_long_screw,rotate -2 deg,FAIL,FAIL,same
+test/logical_anomalies/081.png,logical,1_missing_long_screw,rotate +2 deg,FAIL,FAIL,same
+test/logical_anomalies/081.png,logical,1_missing_long_screw,rotate +5 deg,FAIL,FAIL,same
+test/logical_anomalies/081.png,logical,1_missing_long_screw,occlude 5%,FAIL,FAIL,same
+test/logical_anomalies/081.png,logical,1_missing_long_screw,occlude 10%,FAIL,FAIL,same
+test/logical_anomalies/100.png,logical,1_very_short_screw,brightness-30%,REVIEW,REVIEW,same
+test/logical_anomalies/100.png,logical,1_very_short_screw,brightness-15%,REVIEW,REVIEW,same
+test/logical_anomalies/100.png,logical,1_very_short_screw,brightness+15%,REVIEW,REVIEW,same
+test/logical_anomalies/100.png,logical,1_very_short_screw,brightness+30%,REVIEW,REVIEW,same
+test/logical_anomalies/100.png,logical,1_very_short_screw,contrast x0.7,REVIEW,REVIEW,same
+test/logical_anomalies/100.png,logical,1_very_short_screw,contrast x1.3,REVIEW,REVIEW,same
+test/logical_anomalies/100.png,logical,1_very_short_screw,blur k=5,REVIEW,REVIEW,same
+test/logical_anomalies/100.png,logical,1_very_short_screw,blur k=9,REVIEW,REVIEW,same
+test/logical_anomalies/100.png,logical,1_very_short_screw,noise sigma=5,REVIEW,REVIEW,same
+test/logical_anomalies/100.png,logical,1_very_short_screw,noise sigma=15,REVIEW,FAIL,escalated
+test/logical_anomalies/100.png,logical,1_very_short_screw,rotate -5 deg,REVIEW,REVIEW,same
+test/logical_anomalies/100.png,logical,1_very_short_screw,rotate -2 deg,REVIEW,REVIEW,same
+test/logical_anomalies/100.png,logical,1_very_short_screw,rotate +2 deg,REVIEW,REVIEW,same
+test/logical_anomalies/100.png,logical,1_very_short_screw,rotate +5 deg,REVIEW,REVIEW,same
+test/logical_anomalies/100.png,logical,1_very_short_screw,occlude 5%,REVIEW,REVIEW,same
+test/logical_anomalies/100.png,logical,1_very_short_screw,occlude 10%,REVIEW,REVIEW,same
+test/logical_anomalies/121.png,logical,2_additional_nuts+2_missing_washers,brightness-30%,FAIL,FAIL,same
+test/logical_anomalies/121.png,logical,2_additional_nuts+2_missing_washers,brightness-15%,FAIL,FAIL,same
+test/logical_anomalies/121.png,logical,2_additional_nuts+2_missing_washers,brightness+15%,FAIL,FAIL,same
+test/logical_anomalies/121.png,logical,2_additional_nuts+2_missing_washers,brightness+30%,FAIL,FAIL,same
+test/logical_anomalies/121.png,logical,2_additional_nuts+2_missing_washers,contrast x0.7,FAIL,FAIL,same
+test/logical_anomalies/121.png,logical,2_additional_nuts+2_missing_washers,contrast x1.3,FAIL,FAIL,same
+test/logical_anomalies/121.png,logical,2_additional_nuts+2_missing_washers,blur k=5,FAIL,FAIL,same
+test/logical_anomalies/121.png,logical,2_additional_nuts+2_missing_washers,blur k=9,FAIL,FAIL,same
+test/logical_anomalies/121.png,logical,2_additional_nuts+2_missing_washers,noise sigma=5,FAIL,FAIL,same
+test/logical_anomalies/121.png,logical,2_additional_nuts+2_missing_washers,noise sigma=15,FAIL,FAIL,same
+test/logical_anomalies/121.png,logical,2_additional_nuts+2_missing_washers,rotate -5 deg,FAIL,FAIL,same
+test/logical_anomalies/121.png,logical,2_additional_nuts+2_missing_washers,rotate -2 deg,FAIL,FAIL,same
+test/logical_anomalies/121.png,logical,2_additional_nuts+2_missing_washers,rotate +2 deg,FAIL,FAIL,same
+test/logical_anomalies/121.png,logical,2_additional_nuts+2_missing_washers,rotate +5 deg,FAIL,FAIL,same
+test/logical_anomalies/121.png,logical,2_additional_nuts+2_missing_washers,occlude 5%,FAIL,FAIL,same
+test/logical_anomalies/121.png,logical,2_additional_nuts+2_missing_washers,occlude 10%,FAIL,FAIL,same
+test/logical_anomalies/136.png,logical,1_additional_nut+1_missing_washer,brightness-30%,FAIL,PASS,to_pass
+test/logical_anomalies/136.png,logical,1_additional_nut+1_missing_washer,brightness-15%,FAIL,FAIL,same
+test/logical_anomalies/136.png,logical,1_additional_nut+1_missing_washer,brightness+15%,FAIL,FAIL,same
+test/logical_anomalies/136.png,logical,1_additional_nut+1_missing_washer,brightness+30%,FAIL,FAIL,same
+test/logical_anomalies/136.png,logical,1_additional_nut+1_missing_washer,contrast x0.7,FAIL,PASS,to_pass
+test/logical_anomalies/136.png,logical,1_additional_nut+1_missing_washer,contrast x1.3,FAIL,FAIL,same
+test/logical_anomalies/136.png,logical,1_additional_nut+1_missing_washer,blur k=5,FAIL,PASS,to_pass
+test/logical_anomalies/136.png,logical,1_additional_nut+1_missing_washer,blur k=9,FAIL,PASS,to_pass
+test/logical_anomalies/136.png,logical,1_additional_nut+1_missing_washer,noise sigma=5,FAIL,FAIL,same
+test/logical_anomalies/136.png,logical,1_additional_nut+1_missing_washer,noise sigma=15,FAIL,FAIL,same
+test/logical_anomalies/136.png,logical,1_additional_nut+1_missing_washer,rotate -5 deg,FAIL,FAIL,same
+test/logical_anomalies/136.png,logical,1_additional_nut+1_missing_washer,rotate -2 deg,FAIL,FAIL,same
+test/logical_anomalies/136.png,logical,1_additional_nut+1_missing_washer,rotate +2 deg,FAIL,FAIL,same
+test/logical_anomalies/136.png,logical,1_additional_nut+1_missing_washer,rotate +5 deg,FAIL,FAIL,same
+test/logical_anomalies/136.png,logical,1_additional_nut+1_missing_washer,occlude 5%,FAIL,FAIL,same
+test/logical_anomalies/136.png,logical,1_additional_nut+1_missing_washer,occlude 10%,FAIL,FAIL,same
+test/structural_anomalies/015.png,structural,bag_broken,brightness-30%,REVIEW,REVIEW,same
+test/structural_anomalies/015.png,structural,bag_broken,brightness-15%,REVIEW,REVIEW,same
+test/structural_anomalies/015.png,structural,bag_broken,brightness+15%,REVIEW,REVIEW,same
+test/structural_anomalies/015.png,structural,bag_broken,brightness+30%,REVIEW,REVIEW,same
+test/structural_anomalies/015.png,structural,bag_broken,contrast x0.7,REVIEW,REVIEW,same
+test/structural_anomalies/015.png,structural,bag_broken,contrast x1.3,REVIEW,REVIEW,same
+test/structural_anomalies/015.png,structural,bag_broken,blur k=5,REVIEW,REVIEW,same
+test/structural_anomalies/015.png,structural,bag_broken,blur k=9,REVIEW,REVIEW,same
+test/structural_anomalies/015.png,structural,bag_broken,noise sigma=5,REVIEW,REVIEW,same
+test/structural_anomalies/015.png,structural,bag_broken,noise sigma=15,REVIEW,FAIL,escalated
+test/structural_anomalies/015.png,structural,bag_broken,rotate -5 deg,REVIEW,REVIEW,same
+test/structural_anomalies/015.png,structural,bag_broken,rotate -2 deg,REVIEW,REVIEW,same
+test/structural_anomalies/015.png,structural,bag_broken,rotate +2 deg,REVIEW,REVIEW,same
+test/structural_anomalies/015.png,structural,bag_broken,rotate +5 deg,REVIEW,PASS,to_pass
+test/structural_anomalies/015.png,structural,bag_broken,occlude 5%,REVIEW,REVIEW,same
+test/structural_anomalies/015.png,structural,bag_broken,occlude 10%,REVIEW,REVIEW,same
+test/structural_anomalies/029.png,structural,part_broken,brightness-30%,PASS,PASS,same
+test/structural_anomalies/029.png,structural,part_broken,brightness-15%,PASS,PASS,same
+test/structural_anomalies/029.png,structural,part_broken,brightness+15%,PASS,PASS,same
+test/structural_anomalies/029.png,structural,part_broken,brightness+30%,PASS,REVIEW,to_flag
+test/structural_anomalies/029.png,structural,part_broken,contrast x0.7,PASS,PASS,same
+test/structural_anomalies/029.png,structural,part_broken,contrast x1.3,PASS,REVIEW,to_flag
+test/structural_anomalies/029.png,structural,part_broken,blur k=5,PASS,REVIEW,to_flag
+test/structural_anomalies/029.png,structural,part_broken,blur k=9,PASS,REVIEW,to_flag
+test/structural_anomalies/029.png,structural,part_broken,noise sigma=5,PASS,PASS,same
+test/structural_anomalies/029.png,structural,part_broken,noise sigma=15,PASS,FAIL,to_flag
+test/structural_anomalies/029.png,structural,part_broken,rotate -5 deg,PASS,PASS,same
+test/structural_anomalies/029.png,structural,part_broken,rotate -2 deg,PASS,PASS,same
+test/structural_anomalies/029.png,structural,part_broken,rotate +2 deg,PASS,PASS,same
+test/structural_anomalies/029.png,structural,part_broken,rotate +5 deg,PASS,REVIEW,to_flag
+test/structural_anomalies/029.png,structural,part_broken,occlude 5%,PASS,PASS,same
+test/structural_anomalies/029.png,structural,part_broken,occlude 10%,PASS,PASS,same
+test/structural_anomalies/049.png,structural,color,brightness-30%,PASS,PASS,same
+test/structural_anomalies/049.png,structural,color,brightness-15%,PASS,PASS,same
+test/structural_anomalies/049.png,structural,color,brightness+15%,PASS,PASS,same
+test/structural_anomalies/049.png,structural,color,brightness+30%,PASS,PASS,same
+test/structural_anomalies/049.png,structural,color,contrast x0.7,PASS,PASS,same
+test/structural_anomalies/049.png,structural,color,contrast x1.3,PASS,PASS,same
+test/structural_anomalies/049.png,structural,color,blur k=5,PASS,PASS,same
+test/structural_anomalies/049.png,structural,color,blur k=9,PASS,PASS,same
+test/structural_anomalies/049.png,structural,color,noise sigma=5,PASS,PASS,same
+test/structural_anomalies/049.png,structural,color,noise sigma=15,PASS,FAIL,to_flag
+test/structural_anomalies/049.png,structural,color,rotate -5 deg,PASS,PASS,same
+test/structural_anomalies/049.png,structural,color,rotate -2 deg,PASS,PASS,same
+test/structural_anomalies/049.png,structural,color,rotate +2 deg,PASS,PASS,same
+test/structural_anomalies/049.png,structural,color,rotate +5 deg,PASS,PASS,same
+test/structural_anomalies/049.png,structural,color,occlude 5%,PASS,PASS,same
+test/structural_anomalies/049.png,structural,color,occlude 10%,PASS,PASS,same
+test/structural_anomalies/068.png,structural,contamination,brightness-30%,REVIEW,PASS,to_pass
+test/structural_anomalies/068.png,structural,contamination,brightness-15%,REVIEW,REVIEW,same
+test/structural_anomalies/068.png,structural,contamination,brightness+15%,REVIEW,REVIEW,same
+test/structural_anomalies/068.png,structural,contamination,brightness+30%,REVIEW,REVIEW,same
+test/structural_anomalies/068.png,structural,contamination,contrast x0.7,REVIEW,PASS,to_pass
+test/structural_anomalies/068.png,structural,contamination,contrast x1.3,REVIEW,REVIEW,same
+test/structural_anomalies/068.png,structural,contamination,blur k=5,REVIEW,REVIEW,same
+test/structural_anomalies/068.png,structural,contamination,blur k=9,REVIEW,PASS,to_pass
+test/structural_anomalies/068.png,structural,contamination,noise sigma=5,REVIEW,REVIEW,same
+test/structural_anomalies/068.png,structural,contamination,noise sigma=15,REVIEW,FAIL,escalated
+test/structural_anomalies/068.png,structural,contamination,rotate -5 deg,REVIEW,REVIEW,same
+test/structural_anomalies/068.png,structural,contamination,rotate -2 deg,REVIEW,REVIEW,same
+test/structural_anomalies/068.png,structural,contamination,rotate +2 deg,REVIEW,PASS,to_pass
+test/structural_anomalies/068.png,structural,contamination,rotate +5 deg,REVIEW,PASS,to_pass
+test/structural_anomalies/068.png,structural,contamination,occlude 5%,REVIEW,FAIL,escalated
+test/structural_anomalies/068.png,structural,contamination,occlude 10%,REVIEW,FAIL,escalated

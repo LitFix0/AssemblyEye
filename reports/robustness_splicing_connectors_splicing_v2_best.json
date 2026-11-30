@@ -1,0 +1,4839 @@
+{
+ "category": "splicing_connectors",
+ "detector": "yolo:splicing_v2_best.pt@76c47f1e0822 imgsz=960 min_conf=0.1",
+ "spec_version": "0.2-st04",
+ "split": "dev",
+ "seed": 0,
+ "n_images": 20,
+ "perturbations": [
+  "brightness-30%",
+  "brightness-15%",
+  "brightness+15%",
+  "brightness+30%",
+  "contrast x0.7",
+  "contrast x1.3",
+  "blur k=5",
+  "blur k=9",
+  "noise sigma=5",
+  "noise sigma=15",
+  "rotate -5 deg",
+  "rotate -2 deg",
+  "rotate +2 deg",
+  "rotate +5 deg",
+  "occlude 5%",
+  "occlude 10%"
+ ],
+ "summary": {
+  "brightness-30%": {
+   "family": "brightness",
+   "all": {
+    "n": 20,
+    "same": 20,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "normal": {
+    "n": 8,
+    "same": 8,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "defect": {
+    "n": 12,
+    "same": 12,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   }
+  },
+  "brightness-15%": {
+   "family": "brightness",
+   "all": {
+    "n": 20,
+    "same": 20,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "normal": {
+    "n": 8,
+    "same": 8,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "defect": {
+    "n": 12,
+    "same": 12,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   }
+  },
+  "brightness+15%": {
+   "family": "brightness",
+   "all": {
+    "n": 20,
+    "same": 19,
+    "to_flag": 1,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "normal": {
+    "n": 8,
+    "same": 8,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "defect": {
+    "n": 12,
+    "same": 11,
+    "to_flag": 1,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   }
+  },
+  "brightness+30%": {
+   "family": "brightness",
+   "all": {
+    "n": 20,
+    "same": 19,
+    "to_flag": 1,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "normal": {
+    "n": 8,
+    "same": 8,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "defect": {
+    "n": 12,
+    "same": 11,
+    "to_flag": 1,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   }
+  },
+  "contrast x0.7": {
+   "family": "contrast",
+   "all": {
+    "n": 20,
+    "same": 20,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "normal": {
+    "n": 8,
+    "same": 8,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "defect": {
+    "n": 12,
+    "same": 12,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   }
+  },
+  "contrast x1.3": {
+   "family": "contrast",
+   "all": {
+    "n": 20,
+    "same": 19,
+    "to_flag": 1,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "normal": {
+    "n": 8,
+    "same": 8,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "defect": {
+    "n": 12,
+    "same": 11,
+    "to_flag": 1,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   }
+  },
+  "blur k=5": {
+   "family": "blur",
+   "all": {
+    "n": 20,
+    "same": 20,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "normal": {
+    "n": 8,
+    "same": 8,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "defect": {
+    "n": 12,
+    "same": 12,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   }
+  },
+  "blur k=9": {
+   "family": "blur",
+   "all": {
+    "n": 20,
+    "same": 20,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "normal": {
+    "n": 8,
+    "same": 8,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "defect": {
+    "n": 12,
+    "same": 12,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   }
+  },
+  "noise sigma=5": {
+   "family": "noise",
+   "all": {
+    "n": 20,
+    "same": 20,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "normal": {
+    "n": 8,
+    "same": 8,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "defect": {
+    "n": 12,
+    "same": 12,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   }
+  },
+  "noise sigma=15": {
+   "family": "noise",
+   "all": {
+    "n": 20,
+    "same": 16,
+    "to_flag": 3,
+    "to_pass": 0,
+    "escalated": 1,
+    "relaxed": 0
+   },
+   "normal": {
+    "n": 8,
+    "same": 5,
+    "to_flag": 3,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "defect": {
+    "n": 12,
+    "same": 11,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 1,
+    "relaxed": 0
+   }
+  },
+  "rotate -5 deg": {
+   "family": "rotation",
+   "all": {
+    "n": 20,
+    "same": 4,
+    "to_flag": 14,
+    "to_pass": 0,
+    "escalated": 1,
+    "relaxed": 1
+   },
+   "normal": {
+    "n": 8,
+    "same": 0,
+    "to_flag": 8,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "defect": {
+    "n": 12,
+    "same": 4,
+    "to_flag": 6,
+    "to_pass": 0,
+    "escalated": 1,
+    "relaxed": 1
+   }
+  },
+  "rotate -2 deg": {
+   "family": "rotation",
+   "all": {
+    "n": 20,
+    "same": 19,
+    "to_flag": 1,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "normal": {
+    "n": 8,
+    "same": 8,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "defect": {
+    "n": 12,
+    "same": 11,
+    "to_flag": 1,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   }
+  },
+  "rotate +2 deg": {
+   "family": "rotation",
+   "all": {
+    "n": 20,
+    "same": 17,
+    "to_flag": 2,
+    "to_pass": 0,
+    "escalated": 1,
+    "relaxed": 0
+   },
+   "normal": {
+    "n": 8,
+    "same": 8,
+    "to_flag": 0,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "defect": {
+    "n": 12,
+    "same": 9,
+    "to_flag": 2,
+    "to_pass": 0,
+    "escalated": 1,
+    "relaxed": 0
+   }
+  },
+  "rotate +5 deg": {
+   "family": "rotation",
+   "all": {
+    "n": 20,
+    "same": 6,
+    "to_flag": 12,
+    "to_pass": 0,
+    "escalated": 1,
+    "relaxed": 1
+   },
+   "normal": {
+    "n": 8,
+    "same": 0,
+    "to_flag": 8,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "defect": {
+    "n": 12,
+    "same": 6,
+    "to_flag": 4,
+    "to_pass": 0,
+    "escalated": 1,
+    "relaxed": 1
+   }
+  },
+  "occlude 5%": {
+   "family": "occlusion",
+   "all": {
+    "n": 20,
+    "same": 13,
+    "to_flag": 5,
+    "to_pass": 0,
+    "escalated": 2,
+    "relaxed": 0
+   },
+   "normal": {
+    "n": 8,
+    "same": 4,
+    "to_flag": 4,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "defect": {
+    "n": 12,
+    "same": 9,
+    "to_flag": 1,
+    "to_pass": 0,
+    "escalated": 2,
+    "relaxed": 0
+   }
+  },
+  "occlude 10%": {
+   "family": "occlusion",
+   "all": {
+    "n": 20,
+    "same": 7,
+    "to_flag": 11,
+    "to_pass": 0,
+    "escalated": 2,
+    "relaxed": 0
+   },
+   "normal": {
+    "n": 8,
+    "same": 1,
+    "to_flag": 7,
+    "to_pass": 0,
+    "escalated": 0,
+    "relaxed": 0
+   },
+   "defect": {
+    "n": 12,
+    "same": 6,
+    "to_flag": 4,
+    "to_pass": 0,
+    "escalated": 2,
+    "relaxed": 0
+   }
+  }
+ },
+ "silent_passes": [],
+ "records": [
+  {
+   "image": "test/good/003.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness-30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/003.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness-15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/003.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness+15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/003.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness+30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/003.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "contrast",
+   "perturbation": "contrast x0.7",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/003.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "contrast",
+   "perturbation": "contrast x1.3",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/003.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "blur",
+   "perturbation": "blur k=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/003.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "blur",
+   "perturbation": "blur k=9",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/003.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "noise",
+   "perturbation": "noise sigma=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/003.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "noise",
+   "perturbation": "noise sigma=15",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ]
+  },
+  {
+   "image": "test/good/003.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate -5 deg",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/good/003.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate -2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/003.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate +2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/003.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate +5 deg",
+   "baseline": "PASS",
+   "verdict": "FAIL",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/good/003.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "occlusion",
+   "perturbation": "occlude 5%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/003.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "occlusion",
+   "perturbation": "occlude 10%",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_PART:connector"
+   ]
+  },
+  {
+   "image": "test/good/019.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness-30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/019.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness-15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/019.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness+15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/019.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness+30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/019.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "contrast",
+   "perturbation": "contrast x0.7",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/019.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "contrast",
+   "perturbation": "contrast x1.3",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/019.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "blur",
+   "perturbation": "blur k=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/019.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "blur",
+   "perturbation": "blur k=9",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/019.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "noise",
+   "perturbation": "noise sigma=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/019.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "noise",
+   "perturbation": "noise sigma=15",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/019.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate -5 deg",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/good/019.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate -2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/019.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate +2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/019.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate +5 deg",
+   "baseline": "PASS",
+   "verdict": "FAIL",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/good/019.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "occlusion",
+   "perturbation": "occlude 5%",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/good/019.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "occlusion",
+   "perturbation": "occlude 10%",
+   "baseline": "PASS",
+   "verdict": "FAIL",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "MISSING:cable"
+   ]
+  },
+  {
+   "image": "test/good/039.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness-30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/039.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness-15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/039.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness+15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/039.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness+30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/039.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "contrast",
+   "perturbation": "contrast x0.7",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/039.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "contrast",
+   "perturbation": "contrast x1.3",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/039.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "blur",
+   "perturbation": "blur k=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/039.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "blur",
+   "perturbation": "blur k=9",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/039.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "noise",
+   "perturbation": "noise sigma=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/039.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "noise",
+   "perturbation": "noise sigma=15",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ]
+  },
+  {
+   "image": "test/good/039.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate -5 deg",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/good/039.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate -2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/039.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate +2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/039.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate +5 deg",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/good/039.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "occlusion",
+   "perturbation": "occlude 5%",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_PART:connector"
+   ]
+  },
+  {
+   "image": "test/good/039.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "occlusion",
+   "perturbation": "occlude 10%",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_PART:connector"
+   ]
+  },
+  {
+   "image": "test/good/064.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness-30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/064.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness-15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/064.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness+15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/064.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness+30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/064.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "contrast",
+   "perturbation": "contrast x0.7",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/064.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "contrast",
+   "perturbation": "contrast x1.3",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/064.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "blur",
+   "perturbation": "blur k=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/064.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "blur",
+   "perturbation": "blur k=9",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/064.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "noise",
+   "perturbation": "noise sigma=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/064.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "noise",
+   "perturbation": "noise sigma=15",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/064.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate -5 deg",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/good/064.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate -2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/064.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate +2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/064.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate +5 deg",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/good/064.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "occlusion",
+   "perturbation": "occlude 5%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/064.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "occlusion",
+   "perturbation": "occlude 10%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/081.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness-30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/081.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness-15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/081.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness+15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/081.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness+30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/081.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "contrast",
+   "perturbation": "contrast x0.7",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/081.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "contrast",
+   "perturbation": "contrast x1.3",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/081.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "blur",
+   "perturbation": "blur k=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/081.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "blur",
+   "perturbation": "blur k=9",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/081.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "noise",
+   "perturbation": "noise sigma=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/081.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "noise",
+   "perturbation": "noise sigma=15",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/081.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate -5 deg",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/good/081.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate -2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/081.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate +2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/081.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate +5 deg",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/good/081.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "occlusion",
+   "perturbation": "occlude 5%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/081.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "occlusion",
+   "perturbation": "occlude 10%",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_PART:connector"
+   ]
+  },
+  {
+   "image": "test/good/094.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness-30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/094.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness-15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/094.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness+15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/094.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness+30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/094.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "contrast",
+   "perturbation": "contrast x0.7",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/094.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "contrast",
+   "perturbation": "contrast x1.3",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/094.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "blur",
+   "perturbation": "blur k=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/094.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "blur",
+   "perturbation": "blur k=9",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/094.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "noise",
+   "perturbation": "noise sigma=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/094.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "noise",
+   "perturbation": "noise sigma=15",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ]
+  },
+  {
+   "image": "test/good/094.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate -5 deg",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/good/094.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate -2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/094.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate +2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/094.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate +5 deg",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/good/094.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "occlusion",
+   "perturbation": "occlude 5%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/094.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "occlusion",
+   "perturbation": "occlude 10%",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/good/103.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness-30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/103.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness-15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/103.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness+15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/103.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness+30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/103.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "contrast",
+   "perturbation": "contrast x0.7",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/103.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "contrast",
+   "perturbation": "contrast x1.3",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/103.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "blur",
+   "perturbation": "blur k=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/103.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "blur",
+   "perturbation": "blur k=9",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/103.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "noise",
+   "perturbation": "noise sigma=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/103.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "noise",
+   "perturbation": "noise sigma=15",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/103.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate -5 deg",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/good/103.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate -2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/103.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate +2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/103.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate +5 deg",
+   "baseline": "PASS",
+   "verdict": "FAIL",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/good/103.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "occlusion",
+   "perturbation": "occlude 5%",
+   "baseline": "PASS",
+   "verdict": "FAIL",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "MISSING:cable",
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/good/103.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "occlusion",
+   "perturbation": "occlude 10%",
+   "baseline": "PASS",
+   "verdict": "FAIL",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "CABLE_NOT_CONNECTED:cable",
+    "CABLE_TOO_SHORT:cable"
+   ]
+  },
+  {
+   "image": "test/good/115.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness-30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/115.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness-15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/115.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness+15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/115.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "brightness",
+   "perturbation": "brightness+30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/115.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "contrast",
+   "perturbation": "contrast x0.7",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/115.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "contrast",
+   "perturbation": "contrast x1.3",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/115.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "blur",
+   "perturbation": "blur k=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/115.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "blur",
+   "perturbation": "blur k=9",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/115.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "noise",
+   "perturbation": "noise sigma=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/115.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "noise",
+   "perturbation": "noise sigma=15",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/115.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate -5 deg",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/good/115.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate -2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/115.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate +2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/good/115.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "rotation",
+   "perturbation": "rotate +5 deg",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/good/115.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "occlusion",
+   "perturbation": "occlude 5%",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_PART:connector"
+   ]
+  },
+  {
+   "image": "test/good/115.png",
+   "group": "normal",
+   "stratum": "good",
+   "family": "occlusion",
+   "perturbation": "occlude 10%",
+   "baseline": "PASS",
+   "verdict": "FAIL",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "MISSING:connector"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/004.png",
+   "group": "logical",
+   "stratum": "cable_cut",
+   "family": "brightness",
+   "perturbation": "brightness-30%",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "EXTRA:cable"
+   ],
+   "codes": [
+    "EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/004.png",
+   "group": "logical",
+   "stratum": "cable_cut",
+   "family": "brightness",
+   "perturbation": "brightness-15%",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "EXTRA:cable"
+   ],
+   "codes": [
+    "EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/004.png",
+   "group": "logical",
+   "stratum": "cable_cut",
+   "family": "brightness",
+   "perturbation": "brightness+15%",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "EXTRA:cable"
+   ],
+   "codes": [
+    "EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/004.png",
+   "group": "logical",
+   "stratum": "cable_cut",
+   "family": "brightness",
+   "perturbation": "brightness+30%",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "EXTRA:cable"
+   ],
+   "codes": [
+    "EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/004.png",
+   "group": "logical",
+   "stratum": "cable_cut",
+   "family": "contrast",
+   "perturbation": "contrast x0.7",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "EXTRA:cable"
+   ],
+   "codes": [
+    "EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/004.png",
+   "group": "logical",
+   "stratum": "cable_cut",
+   "family": "contrast",
+   "perturbation": "contrast x1.3",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "EXTRA:cable"
+   ],
+   "codes": [
+    "EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/004.png",
+   "group": "logical",
+   "stratum": "cable_cut",
+   "family": "blur",
+   "perturbation": "blur k=5",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "EXTRA:cable"
+   ],
+   "codes": [
+    "EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/004.png",
+   "group": "logical",
+   "stratum": "cable_cut",
+   "family": "blur",
+   "perturbation": "blur k=9",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "EXTRA:cable"
+   ],
+   "codes": [
+    "EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/004.png",
+   "group": "logical",
+   "stratum": "cable_cut",
+   "family": "noise",
+   "perturbation": "noise sigma=5",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "EXTRA:cable"
+   ],
+   "codes": [
+    "EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/004.png",
+   "group": "logical",
+   "stratum": "cable_cut",
+   "family": "noise",
+   "perturbation": "noise sigma=15",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "EXTRA:cable"
+   ],
+   "codes": [
+    "EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/004.png",
+   "group": "logical",
+   "stratum": "cable_cut",
+   "family": "rotation",
+   "perturbation": "rotate -5 deg",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "EXTRA:cable"
+   ],
+   "codes": [
+    "EXTRA:cable",
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/004.png",
+   "group": "logical",
+   "stratum": "cable_cut",
+   "family": "rotation",
+   "perturbation": "rotate -2 deg",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "EXTRA:cable"
+   ],
+   "codes": [
+    "EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/004.png",
+   "group": "logical",
+   "stratum": "cable_cut",
+   "family": "rotation",
+   "perturbation": "rotate +2 deg",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "EXTRA:cable"
+   ],
+   "codes": [
+    "EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/004.png",
+   "group": "logical",
+   "stratum": "cable_cut",
+   "family": "rotation",
+   "perturbation": "rotate +5 deg",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "EXTRA:cable"
+   ],
+   "codes": [
+    "EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/004.png",
+   "group": "logical",
+   "stratum": "cable_cut",
+   "family": "occlusion",
+   "perturbation": "occlude 5%",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "EXTRA:cable"
+   ],
+   "codes": [
+    "EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/004.png",
+   "group": "logical",
+   "stratum": "cable_cut",
+   "family": "occlusion",
+   "perturbation": "occlude 10%",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "EXTRA:cable"
+   ],
+   "codes": [
+    "CABLE_NOT_CONNECTED:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/029.png",
+   "group": "logical",
+   "stratum": "missing_cable",
+   "family": "brightness",
+   "perturbation": "brightness-30%",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:cable"
+   ],
+   "codes": [
+    "MISSING:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/029.png",
+   "group": "logical",
+   "stratum": "missing_cable",
+   "family": "brightness",
+   "perturbation": "brightness-15%",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:cable"
+   ],
+   "codes": [
+    "MISSING:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/029.png",
+   "group": "logical",
+   "stratum": "missing_cable",
+   "family": "brightness",
+   "perturbation": "brightness+15%",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:cable"
+   ],
+   "codes": [
+    "MISSING:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/029.png",
+   "group": "logical",
+   "stratum": "missing_cable",
+   "family": "brightness",
+   "perturbation": "brightness+30%",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:cable"
+   ],
+   "codes": [
+    "MISSING:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/029.png",
+   "group": "logical",
+   "stratum": "missing_cable",
+   "family": "contrast",
+   "perturbation": "contrast x0.7",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:cable"
+   ],
+   "codes": [
+    "MISSING:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/029.png",
+   "group": "logical",
+   "stratum": "missing_cable",
+   "family": "contrast",
+   "perturbation": "contrast x1.3",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:cable"
+   ],
+   "codes": [
+    "MISSING:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/029.png",
+   "group": "logical",
+   "stratum": "missing_cable",
+   "family": "blur",
+   "perturbation": "blur k=5",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:cable"
+   ],
+   "codes": [
+    "MISSING:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/029.png",
+   "group": "logical",
+   "stratum": "missing_cable",
+   "family": "blur",
+   "perturbation": "blur k=9",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:cable"
+   ],
+   "codes": [
+    "MISSING:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/029.png",
+   "group": "logical",
+   "stratum": "missing_cable",
+   "family": "noise",
+   "perturbation": "noise sigma=5",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:cable"
+   ],
+   "codes": [
+    "MISSING:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/029.png",
+   "group": "logical",
+   "stratum": "missing_cable",
+   "family": "noise",
+   "perturbation": "noise sigma=15",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:cable"
+   ],
+   "codes": [
+    "MISSING:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/029.png",
+   "group": "logical",
+   "stratum": "missing_cable",
+   "family": "rotation",
+   "perturbation": "rotate -5 deg",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:cable"
+   ],
+   "codes": [
+    "MISSING:cable",
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/029.png",
+   "group": "logical",
+   "stratum": "missing_cable",
+   "family": "rotation",
+   "perturbation": "rotate -2 deg",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:cable"
+   ],
+   "codes": [
+    "MISSING:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/029.png",
+   "group": "logical",
+   "stratum": "missing_cable",
+   "family": "rotation",
+   "perturbation": "rotate +2 deg",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:cable"
+   ],
+   "codes": [
+    "MISSING:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/029.png",
+   "group": "logical",
+   "stratum": "missing_cable",
+   "family": "rotation",
+   "perturbation": "rotate +5 deg",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:cable"
+   ],
+   "codes": [
+    "MISSING:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/029.png",
+   "group": "logical",
+   "stratum": "missing_cable",
+   "family": "occlusion",
+   "perturbation": "occlude 5%",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:cable"
+   ],
+   "codes": [
+    "MISSING:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/029.png",
+   "group": "logical",
+   "stratum": "missing_cable",
+   "family": "occlusion",
+   "perturbation": "occlude 10%",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:cable"
+   ],
+   "codes": [
+    "MISSING:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/039.png",
+   "group": "logical",
+   "stratum": "missing_connector",
+   "family": "brightness",
+   "perturbation": "brightness-30%",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "MISSING:connector"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/039.png",
+   "group": "logical",
+   "stratum": "missing_connector",
+   "family": "brightness",
+   "perturbation": "brightness-15%",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/039.png",
+   "group": "logical",
+   "stratum": "missing_connector",
+   "family": "brightness",
+   "perturbation": "brightness+15%",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/039.png",
+   "group": "logical",
+   "stratum": "missing_connector",
+   "family": "brightness",
+   "perturbation": "brightness+30%",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/039.png",
+   "group": "logical",
+   "stratum": "missing_connector",
+   "family": "contrast",
+   "perturbation": "contrast x0.7",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "MISSING:connector"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/039.png",
+   "group": "logical",
+   "stratum": "missing_connector",
+   "family": "contrast",
+   "perturbation": "contrast x1.3",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/039.png",
+   "group": "logical",
+   "stratum": "missing_connector",
+   "family": "blur",
+   "perturbation": "blur k=5",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/039.png",
+   "group": "logical",
+   "stratum": "missing_connector",
+   "family": "blur",
+   "perturbation": "blur k=9",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/039.png",
+   "group": "logical",
+   "stratum": "missing_connector",
+   "family": "noise",
+   "perturbation": "noise sigma=5",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/039.png",
+   "group": "logical",
+   "stratum": "missing_connector",
+   "family": "noise",
+   "perturbation": "noise sigma=15",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/039.png",
+   "group": "logical",
+   "stratum": "missing_connector",
+   "family": "rotation",
+   "perturbation": "rotate -5 deg",
+   "baseline": "FAIL",
+   "verdict": "REVIEW",
+   "move": "relaxed",
+   "baseline_codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "COMPETING_CLASSES:connector_3",
+    "UNCERTAIN_EXTRA:connector",
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/039.png",
+   "group": "logical",
+   "stratum": "missing_connector",
+   "family": "rotation",
+   "perturbation": "rotate -2 deg",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/039.png",
+   "group": "logical",
+   "stratum": "missing_connector",
+   "family": "rotation",
+   "perturbation": "rotate +2 deg",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "MISSING:connector"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/039.png",
+   "group": "logical",
+   "stratum": "missing_connector",
+   "family": "rotation",
+   "perturbation": "rotate +5 deg",
+   "baseline": "FAIL",
+   "verdict": "REVIEW",
+   "move": "relaxed",
+   "baseline_codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_PART:connector"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/039.png",
+   "group": "logical",
+   "stratum": "missing_connector",
+   "family": "occlusion",
+   "perturbation": "occlude 5%",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/039.png",
+   "group": "logical",
+   "stratum": "missing_connector",
+   "family": "occlusion",
+   "perturbation": "occlude 10%",
+   "baseline": "FAIL",
+   "verdict": "FAIL",
+   "move": "same",
+   "baseline_codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/048.png",
+   "group": "logical",
+   "stratum": "extra_cable",
+   "family": "brightness",
+   "perturbation": "brightness-30%",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/048.png",
+   "group": "logical",
+   "stratum": "extra_cable",
+   "family": "brightness",
+   "perturbation": "brightness-15%",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/048.png",
+   "group": "logical",
+   "stratum": "extra_cable",
+   "family": "brightness",
+   "perturbation": "brightness+15%",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/048.png",
+   "group": "logical",
+   "stratum": "extra_cable",
+   "family": "brightness",
+   "perturbation": "brightness+30%",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/048.png",
+   "group": "logical",
+   "stratum": "extra_cable",
+   "family": "contrast",
+   "perturbation": "contrast x0.7",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/048.png",
+   "group": "logical",
+   "stratum": "extra_cable",
+   "family": "contrast",
+   "perturbation": "contrast x1.3",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/048.png",
+   "group": "logical",
+   "stratum": "extra_cable",
+   "family": "blur",
+   "perturbation": "blur k=5",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/048.png",
+   "group": "logical",
+   "stratum": "extra_cable",
+   "family": "blur",
+   "perturbation": "blur k=9",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/048.png",
+   "group": "logical",
+   "stratum": "extra_cable",
+   "family": "noise",
+   "perturbation": "noise sigma=5",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/048.png",
+   "group": "logical",
+   "stratum": "extra_cable",
+   "family": "noise",
+   "perturbation": "noise sigma=15",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/048.png",
+   "group": "logical",
+   "stratum": "extra_cable",
+   "family": "rotation",
+   "perturbation": "rotate -5 deg",
+   "baseline": "REVIEW",
+   "verdict": "FAIL",
+   "move": "escalated",
+   "baseline_codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ],
+   "codes": [
+    "DUPLICATE_DETECTION:connector_3",
+    "EXTRA:cable",
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/048.png",
+   "group": "logical",
+   "stratum": "extra_cable",
+   "family": "rotation",
+   "perturbation": "rotate -2 deg",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/048.png",
+   "group": "logical",
+   "stratum": "extra_cable",
+   "family": "rotation",
+   "perturbation": "rotate +2 deg",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/048.png",
+   "group": "logical",
+   "stratum": "extra_cable",
+   "family": "rotation",
+   "perturbation": "rotate +5 deg",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector",
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/048.png",
+   "group": "logical",
+   "stratum": "extra_cable",
+   "family": "occlusion",
+   "perturbation": "occlude 5%",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_EXTRA:cable",
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/048.png",
+   "group": "logical",
+   "stratum": "extra_cable",
+   "family": "occlusion",
+   "perturbation": "occlude 10%",
+   "baseline": "REVIEW",
+   "verdict": "FAIL",
+   "move": "escalated",
+   "baseline_codes": [
+    "UNCERTAIN_EXTRA:cable"
+   ],
+   "codes": [
+    "EXTRA:connector",
+    "UNCERTAIN_EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/066.png",
+   "group": "logical",
+   "stratum": "cable_too_short_T3",
+   "family": "brightness",
+   "perturbation": "brightness-30%",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/066.png",
+   "group": "logical",
+   "stratum": "cable_too_short_T3",
+   "family": "brightness",
+   "perturbation": "brightness-15%",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/066.png",
+   "group": "logical",
+   "stratum": "cable_too_short_T3",
+   "family": "brightness",
+   "perturbation": "brightness+15%",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/066.png",
+   "group": "logical",
+   "stratum": "cable_too_short_T3",
+   "family": "brightness",
+   "perturbation": "brightness+30%",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/066.png",
+   "group": "logical",
+   "stratum": "cable_too_short_T3",
+   "family": "contrast",
+   "perturbation": "contrast x0.7",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/066.png",
+   "group": "logical",
+   "stratum": "cable_too_short_T3",
+   "family": "contrast",
+   "perturbation": "contrast x1.3",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/066.png",
+   "group": "logical",
+   "stratum": "cable_too_short_T3",
+   "family": "blur",
+   "perturbation": "blur k=5",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/066.png",
+   "group": "logical",
+   "stratum": "cable_too_short_T3",
+   "family": "blur",
+   "perturbation": "blur k=9",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/066.png",
+   "group": "logical",
+   "stratum": "cable_too_short_T3",
+   "family": "noise",
+   "perturbation": "noise sigma=5",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/066.png",
+   "group": "logical",
+   "stratum": "cable_too_short_T3",
+   "family": "noise",
+   "perturbation": "noise sigma=15",
+   "baseline": "REVIEW",
+   "verdict": "FAIL",
+   "move": "escalated",
+   "baseline_codes": [
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "MISSING:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/066.png",
+   "group": "logical",
+   "stratum": "cable_too_short_T3",
+   "family": "rotation",
+   "perturbation": "rotate -5 deg",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector",
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/066.png",
+   "group": "logical",
+   "stratum": "cable_too_short_T3",
+   "family": "rotation",
+   "perturbation": "rotate -2 deg",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/066.png",
+   "group": "logical",
+   "stratum": "cable_too_short_T3",
+   "family": "rotation",
+   "perturbation": "rotate +2 deg",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/066.png",
+   "group": "logical",
+   "stratum": "cable_too_short_T3",
+   "family": "rotation",
+   "perturbation": "rotate +5 deg",
+   "baseline": "REVIEW",
+   "verdict": "FAIL",
+   "move": "escalated",
+   "baseline_codes": [
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "CABLE_TOO_SHORT:cable",
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/066.png",
+   "group": "logical",
+   "stratum": "cable_too_short_T3",
+   "family": "occlusion",
+   "perturbation": "occlude 5%",
+   "baseline": "REVIEW",
+   "verdict": "FAIL",
+   "move": "escalated",
+   "baseline_codes": [
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "MISSING:connector",
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/066.png",
+   "group": "logical",
+   "stratum": "cable_too_short_T3",
+   "family": "occlusion",
+   "perturbation": "occlude 10%",
+   "baseline": "REVIEW",
+   "verdict": "FAIL",
+   "move": "escalated",
+   "baseline_codes": [
+    "UNCERTAIN_PART:cable"
+   ],
+   "codes": [
+    "MISSING:cable",
+    "UNCERTAIN_PART:connector"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/083.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "brightness",
+   "perturbation": "brightness-30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/083.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "brightness",
+   "perturbation": "brightness-15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/083.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "brightness",
+   "perturbation": "brightness+15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/083.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "brightness",
+   "perturbation": "brightness+30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/083.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "contrast",
+   "perturbation": "contrast x0.7",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/083.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "contrast",
+   "perturbation": "contrast x1.3",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/083.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "blur",
+   "perturbation": "blur k=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/083.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "blur",
+   "perturbation": "blur k=9",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/083.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "noise",
+   "perturbation": "noise sigma=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/083.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "noise",
+   "perturbation": "noise sigma=15",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/083.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "rotation",
+   "perturbation": "rotate -5 deg",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/083.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "rotation",
+   "perturbation": "rotate -2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/083.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "rotation",
+   "perturbation": "rotate +2 deg",
+   "baseline": "PASS",
+   "verdict": "FAIL",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/083.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "rotation",
+   "perturbation": "rotate +5 deg",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/083.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "occlusion",
+   "perturbation": "occlude 5%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/083.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "occlusion",
+   "perturbation": "occlude 10%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/101.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "brightness",
+   "perturbation": "brightness-30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/101.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "brightness",
+   "perturbation": "brightness-15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/101.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "brightness",
+   "perturbation": "brightness+15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/101.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "brightness",
+   "perturbation": "brightness+30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/101.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "contrast",
+   "perturbation": "contrast x0.7",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/101.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "contrast",
+   "perturbation": "contrast x1.3",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/101.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "blur",
+   "perturbation": "blur k=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/101.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "blur",
+   "perturbation": "blur k=9",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/101.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "noise",
+   "perturbation": "noise sigma=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/101.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "noise",
+   "perturbation": "noise sigma=15",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/101.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "rotation",
+   "perturbation": "rotate -5 deg",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/logical_anomalies/101.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "rotation",
+   "perturbation": "rotate -2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/101.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "rotation",
+   "perturbation": "rotate +2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/101.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "rotation",
+   "perturbation": "rotate +5 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/101.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "occlusion",
+   "perturbation": "occlude 5%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/logical_anomalies/101.png",
+   "group": "logical",
+   "stratum": "wrong_cable_location",
+   "family": "occlusion",
+   "perturbation": "occlude 10%",
+   "baseline": "PASS",
+   "verdict": "FAIL",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "CABLE_NOT_CONNECTED:cable",
+    "CONNECTOR_TYPE_MISMATCH:connector"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/005.png",
+   "group": "structural",
+   "stratum": "broken_cable",
+   "family": "brightness",
+   "perturbation": "brightness-30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/005.png",
+   "group": "structural",
+   "stratum": "broken_cable",
+   "family": "brightness",
+   "perturbation": "brightness-15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/005.png",
+   "group": "structural",
+   "stratum": "broken_cable",
+   "family": "brightness",
+   "perturbation": "brightness+15%",
+   "baseline": "PASS",
+   "verdict": "FAIL",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/005.png",
+   "group": "structural",
+   "stratum": "broken_cable",
+   "family": "brightness",
+   "perturbation": "brightness+30%",
+   "baseline": "PASS",
+   "verdict": "FAIL",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/005.png",
+   "group": "structural",
+   "stratum": "broken_cable",
+   "family": "contrast",
+   "perturbation": "contrast x0.7",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/005.png",
+   "group": "structural",
+   "stratum": "broken_cable",
+   "family": "contrast",
+   "perturbation": "contrast x1.3",
+   "baseline": "PASS",
+   "verdict": "FAIL",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/005.png",
+   "group": "structural",
+   "stratum": "broken_cable",
+   "family": "blur",
+   "perturbation": "blur k=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/005.png",
+   "group": "structural",
+   "stratum": "broken_cable",
+   "family": "blur",
+   "perturbation": "blur k=9",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/005.png",
+   "group": "structural",
+   "stratum": "broken_cable",
+   "family": "noise",
+   "perturbation": "noise sigma=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/005.png",
+   "group": "structural",
+   "stratum": "broken_cable",
+   "family": "noise",
+   "perturbation": "noise sigma=15",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/005.png",
+   "group": "structural",
+   "stratum": "broken_cable",
+   "family": "rotation",
+   "perturbation": "rotate -5 deg",
+   "baseline": "PASS",
+   "verdict": "FAIL",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "EXTRA:cable",
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/005.png",
+   "group": "structural",
+   "stratum": "broken_cable",
+   "family": "rotation",
+   "perturbation": "rotate -2 deg",
+   "baseline": "PASS",
+   "verdict": "FAIL",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/005.png",
+   "group": "structural",
+   "stratum": "broken_cable",
+   "family": "rotation",
+   "perturbation": "rotate +2 deg",
+   "baseline": "PASS",
+   "verdict": "FAIL",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/005.png",
+   "group": "structural",
+   "stratum": "broken_cable",
+   "family": "rotation",
+   "perturbation": "rotate +5 deg",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/005.png",
+   "group": "structural",
+   "stratum": "broken_cable",
+   "family": "occlusion",
+   "perturbation": "occlude 5%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/005.png",
+   "group": "structural",
+   "stratum": "broken_cable",
+   "family": "occlusion",
+   "perturbation": "occlude 10%",
+   "baseline": "PASS",
+   "verdict": "FAIL",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "MISSING:connector"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/022.png",
+   "group": "structural",
+   "stratum": "broken_connector",
+   "family": "brightness",
+   "perturbation": "brightness-30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/022.png",
+   "group": "structural",
+   "stratum": "broken_connector",
+   "family": "brightness",
+   "perturbation": "brightness-15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/022.png",
+   "group": "structural",
+   "stratum": "broken_connector",
+   "family": "brightness",
+   "perturbation": "brightness+15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/022.png",
+   "group": "structural",
+   "stratum": "broken_connector",
+   "family": "brightness",
+   "perturbation": "brightness+30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/022.png",
+   "group": "structural",
+   "stratum": "broken_connector",
+   "family": "contrast",
+   "perturbation": "contrast x0.7",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/022.png",
+   "group": "structural",
+   "stratum": "broken_connector",
+   "family": "contrast",
+   "perturbation": "contrast x1.3",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/022.png",
+   "group": "structural",
+   "stratum": "broken_connector",
+   "family": "blur",
+   "perturbation": "blur k=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/022.png",
+   "group": "structural",
+   "stratum": "broken_connector",
+   "family": "blur",
+   "perturbation": "blur k=9",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/022.png",
+   "group": "structural",
+   "stratum": "broken_connector",
+   "family": "noise",
+   "perturbation": "noise sigma=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/022.png",
+   "group": "structural",
+   "stratum": "broken_connector",
+   "family": "noise",
+   "perturbation": "noise sigma=15",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/022.png",
+   "group": "structural",
+   "stratum": "broken_connector",
+   "family": "rotation",
+   "perturbation": "rotate -5 deg",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/022.png",
+   "group": "structural",
+   "stratum": "broken_connector",
+   "family": "rotation",
+   "perturbation": "rotate -2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/022.png",
+   "group": "structural",
+   "stratum": "broken_connector",
+   "family": "rotation",
+   "perturbation": "rotate +2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/022.png",
+   "group": "structural",
+   "stratum": "broken_connector",
+   "family": "rotation",
+   "perturbation": "rotate +5 deg",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/022.png",
+   "group": "structural",
+   "stratum": "broken_connector",
+   "family": "occlusion",
+   "perturbation": "occlude 5%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/022.png",
+   "group": "structural",
+   "stratum": "broken_connector",
+   "family": "occlusion",
+   "perturbation": "occlude 10%",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_PART:cable"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/037.png",
+   "group": "structural",
+   "stratum": "color",
+   "family": "brightness",
+   "perturbation": "brightness-30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/037.png",
+   "group": "structural",
+   "stratum": "color",
+   "family": "brightness",
+   "perturbation": "brightness-15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/037.png",
+   "group": "structural",
+   "stratum": "color",
+   "family": "brightness",
+   "perturbation": "brightness+15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/037.png",
+   "group": "structural",
+   "stratum": "color",
+   "family": "brightness",
+   "perturbation": "brightness+30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/037.png",
+   "group": "structural",
+   "stratum": "color",
+   "family": "contrast",
+   "perturbation": "contrast x0.7",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/037.png",
+   "group": "structural",
+   "stratum": "color",
+   "family": "contrast",
+   "perturbation": "contrast x1.3",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/037.png",
+   "group": "structural",
+   "stratum": "color",
+   "family": "blur",
+   "perturbation": "blur k=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/037.png",
+   "group": "structural",
+   "stratum": "color",
+   "family": "blur",
+   "perturbation": "blur k=9",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/037.png",
+   "group": "structural",
+   "stratum": "color",
+   "family": "noise",
+   "perturbation": "noise sigma=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/037.png",
+   "group": "structural",
+   "stratum": "color",
+   "family": "noise",
+   "perturbation": "noise sigma=15",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/037.png",
+   "group": "structural",
+   "stratum": "color",
+   "family": "rotation",
+   "perturbation": "rotate -5 deg",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/037.png",
+   "group": "structural",
+   "stratum": "color",
+   "family": "rotation",
+   "perturbation": "rotate -2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/037.png",
+   "group": "structural",
+   "stratum": "color",
+   "family": "rotation",
+   "perturbation": "rotate +2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/037.png",
+   "group": "structural",
+   "stratum": "color",
+   "family": "rotation",
+   "perturbation": "rotate +5 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/037.png",
+   "group": "structural",
+   "stratum": "color",
+   "family": "occlusion",
+   "perturbation": "occlude 5%",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "COMPETING_CLASSES:connector_3",
+    "UNCERTAIN_PART:connector"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/037.png",
+   "group": "structural",
+   "stratum": "color",
+   "family": "occlusion",
+   "perturbation": "occlude 10%",
+   "baseline": "PASS",
+   "verdict": "REVIEW",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "UNCERTAIN_PART:connector"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/055.png",
+   "group": "structural",
+   "stratum": "flipped_connector",
+   "family": "brightness",
+   "perturbation": "brightness-30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/055.png",
+   "group": "structural",
+   "stratum": "flipped_connector",
+   "family": "brightness",
+   "perturbation": "brightness-15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/055.png",
+   "group": "structural",
+   "stratum": "flipped_connector",
+   "family": "brightness",
+   "perturbation": "brightness+15%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/055.png",
+   "group": "structural",
+   "stratum": "flipped_connector",
+   "family": "brightness",
+   "perturbation": "brightness+30%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/055.png",
+   "group": "structural",
+   "stratum": "flipped_connector",
+   "family": "contrast",
+   "perturbation": "contrast x0.7",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/055.png",
+   "group": "structural",
+   "stratum": "flipped_connector",
+   "family": "contrast",
+   "perturbation": "contrast x1.3",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/055.png",
+   "group": "structural",
+   "stratum": "flipped_connector",
+   "family": "blur",
+   "perturbation": "blur k=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/055.png",
+   "group": "structural",
+   "stratum": "flipped_connector",
+   "family": "blur",
+   "perturbation": "blur k=9",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/055.png",
+   "group": "structural",
+   "stratum": "flipped_connector",
+   "family": "noise",
+   "perturbation": "noise sigma=5",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/055.png",
+   "group": "structural",
+   "stratum": "flipped_connector",
+   "family": "noise",
+   "perturbation": "noise sigma=15",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/055.png",
+   "group": "structural",
+   "stratum": "flipped_connector",
+   "family": "rotation",
+   "perturbation": "rotate -5 deg",
+   "baseline": "PASS",
+   "verdict": "FAIL",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "EXTRA:cable",
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/055.png",
+   "group": "structural",
+   "stratum": "flipped_connector",
+   "family": "rotation",
+   "perturbation": "rotate -2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/055.png",
+   "group": "structural",
+   "stratum": "flipped_connector",
+   "family": "rotation",
+   "perturbation": "rotate +2 deg",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/055.png",
+   "group": "structural",
+   "stratum": "flipped_connector",
+   "family": "rotation",
+   "perturbation": "rotate +5 deg",
+   "baseline": "PASS",
+   "verdict": "FAIL",
+   "move": "to_flag",
+   "baseline_codes": [],
+   "codes": [
+    "EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/055.png",
+   "group": "structural",
+   "stratum": "flipped_connector",
+   "family": "occlusion",
+   "perturbation": "occlude 5%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/055.png",
+   "group": "structural",
+   "stratum": "flipped_connector",
+   "family": "occlusion",
+   "perturbation": "occlude 10%",
+   "baseline": "PASS",
+   "verdict": "PASS",
+   "move": "same",
+   "baseline_codes": [],
+   "codes": []
+  },
+  {
+   "image": "test/structural_anomalies/071.png",
+   "group": "structural",
+   "stratum": "unknown_cable_color",
+   "family": "brightness",
+   "perturbation": "brightness-30%",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ],
+   "codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/071.png",
+   "group": "structural",
+   "stratum": "unknown_cable_color",
+   "family": "brightness",
+   "perturbation": "brightness-15%",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ],
+   "codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/071.png",
+   "group": "structural",
+   "stratum": "unknown_cable_color",
+   "family": "brightness",
+   "perturbation": "brightness+15%",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ],
+   "codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/071.png",
+   "group": "structural",
+   "stratum": "unknown_cable_color",
+   "family": "brightness",
+   "perturbation": "brightness+30%",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ],
+   "codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/071.png",
+   "group": "structural",
+   "stratum": "unknown_cable_color",
+   "family": "contrast",
+   "perturbation": "contrast x0.7",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ],
+   "codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/071.png",
+   "group": "structural",
+   "stratum": "unknown_cable_color",
+   "family": "contrast",
+   "perturbation": "contrast x1.3",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ],
+   "codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/071.png",
+   "group": "structural",
+   "stratum": "unknown_cable_color",
+   "family": "blur",
+   "perturbation": "blur k=5",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ],
+   "codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/071.png",
+   "group": "structural",
+   "stratum": "unknown_cable_color",
+   "family": "blur",
+   "perturbation": "blur k=9",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ],
+   "codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/071.png",
+   "group": "structural",
+   "stratum": "unknown_cable_color",
+   "family": "noise",
+   "perturbation": "noise sigma=5",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ],
+   "codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/071.png",
+   "group": "structural",
+   "stratum": "unknown_cable_color",
+   "family": "noise",
+   "perturbation": "noise sigma=15",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ],
+   "codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/071.png",
+   "group": "structural",
+   "stratum": "unknown_cable_color",
+   "family": "rotation",
+   "perturbation": "rotate -5 deg",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ],
+   "codes": [
+    "CABLE_COLOR_UNKNOWN:cable",
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/071.png",
+   "group": "structural",
+   "stratum": "unknown_cable_color",
+   "family": "rotation",
+   "perturbation": "rotate -2 deg",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ],
+   "codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/071.png",
+   "group": "structural",
+   "stratum": "unknown_cable_color",
+   "family": "rotation",
+   "perturbation": "rotate +2 deg",
+   "baseline": "REVIEW",
+   "verdict": "FAIL",
+   "move": "escalated",
+   "baseline_codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ],
+   "codes": [
+    "EXTRA:cable"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/071.png",
+   "group": "structural",
+   "stratum": "unknown_cable_color",
+   "family": "rotation",
+   "perturbation": "rotate +5 deg",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ],
+   "codes": [
+    "CABLE_COLOR_UNKNOWN:cable",
+    "UNCERTAIN_EXTRA:connector"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/071.png",
+   "group": "structural",
+   "stratum": "unknown_cable_color",
+   "family": "occlusion",
+   "perturbation": "occlude 5%",
+   "baseline": "REVIEW",
+   "verdict": "FAIL",
+   "move": "escalated",
+   "baseline_codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ],
+   "codes": [
+    "CABLE_COLOR_UNKNOWN:cable",
+    "CABLE_NOT_CONNECTED:cable",
+    "CABLE_TOO_SHORT:cable"
+   ]
+  },
+  {
+   "image": "test/structural_anomalies/071.png",
+   "group": "structural",
+   "stratum": "unknown_cable_color",
+   "family": "occlusion",
+   "perturbation": "occlude 10%",
+   "baseline": "REVIEW",
+   "verdict": "REVIEW",
+   "move": "same",
+   "baseline_codes": [
+    "CABLE_COLOR_UNKNOWN:cable"
+   ],
+   "codes": [
+    "UNCERTAIN_PART:connector"
+   ]
+  }
+ ]
+}

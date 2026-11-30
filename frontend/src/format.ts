@@ -1,4 +1,4 @@
-import type { Finding, Status } from "./types";
+import type { Decision, Finding, Status } from "./types";
 
 export const STATUS_TEXT: Record<Status, { title: string; hint: string }> = {
   PASS: { title: "PASS", hint: "All checked requirements are met." },
@@ -36,3 +36,9 @@ export function nextDayStartIso(day: string): string {
   const [y, m, d] = day.split("-").map(Number);
   return new Date(y, m - 1, d + 1).toISOString();
 }
+
+export const DECISION_TEXT: Record<Decision, string> = {
+  confirm_pass: "Reviewer: OK",
+  confirm_fail: "Reviewer: defect",
+  unsure: "Reviewer: unsure",
+};

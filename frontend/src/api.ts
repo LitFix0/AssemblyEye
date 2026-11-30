@@ -1,4 +1,4 @@
-import type { InspectionList, InspectionResponse, ProductInfo, Status } from "./types";
+import type { Decision, InspectionList, InspectionResponse, ProductInfo, Review, Status } from "./types";
 
 export class ApiRequestError extends Error {
   constructor(public code: string, message: string, public httpStatus: number) {
@@ -45,6 +45,7 @@ export interface HistoryFilter {
   code: string;
   since: string; // ISO instant, inclusive; "" = no bound
   until: string; // ISO instant, exclusive; "" = no bound
+  reviewed: "" | "true" | "false"; // "" = either
   limit: number;
   offset: number;
 }
@@ -62,4 +63,16 @@ export async function getInspection(id: string): Promise<InspectionResponse> {
 export async function deleteInspection(id: string): Promise<void> {
   const res = await send(`/inspections/${encodeURIComponent(id)}`, { method: "DELETE" });
   if (!res.ok) await parse<unknown>(res); // throws the API's error
+}
+
+export async function listReviews(id: string): Promise<Review[]> {
+  return parse<Review[]>(await send(`/inspections/${encodeURIComponent(id)}/reviews`));
+}
+
+export async function addReview(id: string, decision: Decision, reviewer: string, note: string): Promise<Review> {
+  return parse<Review>(await send(`/inspections/${encodeURIComponent(id)}/review`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ decision, reviewer, note }),
+  }));
 }

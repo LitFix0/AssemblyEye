@@ -1,8 +1,11 @@
 from datetime import datetime
+from typing import Annotated, Literal
 
-from pydantic import BaseModel
+from pydantic import BaseModel, StringConstraints
 
 from app.schemas.inspection import InspectionResult, Status
+
+Decision = Literal["confirm_pass", "confirm_fail", "unsure"]
 
 
 class Evidence(BaseModel):
@@ -51,6 +54,7 @@ class InspectionSummary(BaseModel):
     detector: str
     finding_codes: list[str]
     total_ms: float
+    latest_review: Decision | None = None  # newest reviewer opinion; None = not reviewed
 
 
 class InspectionList(BaseModel):
@@ -58,3 +62,19 @@ class InspectionList(BaseModel):
     total: int  # rows matching the filters, ignoring limit/offset
     limit: int
     offset: int
+
+
+class ReviewIn(BaseModel):
+    decision: Decision
+    reviewer: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=80)]
+    note: Annotated[str, StringConstraints(strip_whitespace=True, max_length=500)] = ""
+
+
+class ReviewOut(BaseModel):
+    """A reviewer's opinion. It is NOT ground truth and never changes the inspection's own status."""
+    review_id: str
+    inspection_id: str
+    created_at: datetime
+    decision: Decision
+    reviewer: str
+    note: str
